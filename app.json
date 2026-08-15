@@ -1,0 +1,70 @@
+{
+  "expo": {
+    "name": "Namaz Nearby",
+    "slug": "namaz-nearby",
+    "version": "1.0.0",
+    "runtimeVersion": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "automatic",
+    "scheme": "namaznearby",
+    "description": "Find prayer times, nearby masjids, Qibla direction, and Islamic resources nearby.",
+    "homepage": "https://namaznearby.com",
+    "plugins": [
+      "expo-router",
+      [
+        "expo-location",
+        {
+          "locationAlwaysAndWhenInUsePermission": "Allow Namaz Nearby to access your location for prayer times and nearby masjids."
+        }
+      ]
+    ],
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#0f766e"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.namaznearby.app",
+      "buildNumber": "1",
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "We use your location to calculate accurate prayer times, find nearby masjids, and determine Qibla direction.",
+        "NSLocationAlwaysAndWhenInUseUsageDescription": "We use your location to calculate accurate prayer times, find nearby masjids, and determine Qibla direction.",
+        "NSCalendarsUsageDescription": "We use your calendar to remind you of prayer times.",
+        "UIRequiresFullScreen": false
+      }
+    },
+    "android": {
+      "permissions": [
+        "android.permission.ACCESS_COARSE_LOCATION",
+        "android.permission.ACCESS_FINE_LOCATION",
+        "android.permission.INTERNET",
+        "android.permission.ACCESS_NETWORK_STATE"
+      ],
+      "package": "com.namaznearby.app",
+      "intentFilters": [
+        {
+          "action": "android.intent.action.MAIN",
+          "category": [
+            "android.intent.category.LAUNCHER"
+          ]
+        }
+      ],
+      "softwareKeyboardLayoutMode": "pan",
+      "versionCode": 1
+    },
+    "web": {
+      "favicon": "./assets/icon.png"
+    },
+    "updates": {
+      "fallbackToCacheTimeout": 0,
+      "url": "https://u.expo.dev/your-project-id"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "your-project-id"
+      }
+    }
+  }
+}

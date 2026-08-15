@@ -1,0 +1,30 @@
+{
+  "cli": {
+    "version": ">= 5.9.1",
+    "promptToConfigurePushNotifications": false
+  },
+  "build": {
+    "production": {
+      "node": "20.9.0",
+      "npm": "10.2.3"
+    },
+    "preview": {
+      "node": "20.9.0",
+      "npm": "10.2.3",
+      "distribution": "internal"
+    },
+    "development": {
+      "node": "20.9.0",
+      "npm": "10.2.3",
+      "developmentClient": true
+    }
+  },
+  "submit": {
+    "production": {
+      "android": {
+        "serviceAccount": "google-services.json",
+        "track": "internal"
+      }
+    }
+  }
+}
